@@ -1,0 +1,69 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    function validQuestionId(id) { return id is int && id >= 1 && id <= 1187; }
+
+    match /comments/{commentId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['questionId','authorUid','body','parentId','rootId','status','createdAt'])
+        && validQuestionId(request.resource.data.questionId)
+        && request.resource.data.authorUid == request.auth.uid
+        && request.resource.data.body is string
+        && request.resource.data.body.size() >= 1
+        && request.resource.data.body.size() <= 1000
+        && request.resource.data.status == 'active';
+      allow update: if signedIn()
+        && (resource.data.authorUid == request.auth.uid || isAdmin())
+        && request.resource.data.authorUid == resource.data.authorUid
+        && request.resource.data.questionId == resource.data.questionId
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['body','status','deletedAt','editedAt'])
+        && request.resource.data.body is string
+        && request.resource.data.body.size() <= 1000
+        && request.resource.data.status in ['active','deleted','hidden'];
+      allow delete: if isAdmin();
+    }
+
+    match /threads/{threadId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['questionId','topic','book','sourceGroup','questionSnippet','commentCount','lastActivityAt'])
+        && validQuestionId(request.resource.data.questionId)
+        && request.resource.data.commentCount == 1
+        && request.resource.data.topic is string
+        && request.resource.data.book is string
+        && request.resource.data.questionSnippet is string
+        && request.resource.data.questionSnippet.size() <= 220;
+      allow update: if signedIn()
+        && request.resource.data.questionId == resource.data.questionId
+        && request.resource.data.topic == resource.data.topic
+        && request.resource.data.book == resource.data.book
+        && request.resource.data.sourceGroup == resource.data.sourceGroup
+        && request.resource.data.questionSnippet == resource.data.questionSnippet
+        && request.resource.data.commentCount >= 0
+        && (request.resource.data.commentCount == resource.data.commentCount + 1
+            || request.resource.data.commentCount == resource.data.commentCount - 1);
+      allow delete: if isAdmin();
+    }
+
+    match /reports/{reportId} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['questionId','commentId','reporterUid','createdAt'])
+        && validQuestionId(request.resource.data.questionId)
+        && request.resource.data.reporterUid == request.auth.uid
+        && request.resource.data.commentId is string;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Add an empty document at admins/{your Firebase UID} from the Firebase Console
+    // if you later want moderator privileges. Client users cannot create admin records.
+    match /admins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}
