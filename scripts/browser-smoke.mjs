@@ -13,9 +13,11 @@ page.on("pageerror",error=>errors.push(error.message));
 try{
   await page.goto(origin+"/",{waitUntil:"domcontentloaded"});
   await page.waitForFunction(()=>window.__FINAL_SBAS_BANK_READY__===true&&document.querySelector("[data-search]"),null,{timeout:60000});
+  console.log("Application shell and reader loaded");
   const count=await page.evaluate(()=>window.__FINAL_SBAS_QUESTIONS__?.length);
   assert.equal(count,1187,"Question bank did not load");
 
+  console.log("Testing search and discussion route");
   await page.locator("[data-search]").click();
   await page.locator("#reader-query").fill("atrial fibrillation");
   await page.locator("#reader-results li button").first().waitFor({timeout:15000});
@@ -32,6 +34,7 @@ try{
   await page.locator("[data-large]").click();
   assert.equal(await page.evaluate(()=>document.documentElement.style.getPropertyValue("--reader-font-size")),"17px");
 
+  console.log("Testing figure zoom");
   await page.goto(origin+"/#/discussion/24",{waitUntil:"domcontentloaded"});
   await page.waitForFunction(()=>document.querySelector("#discussion-question-24 .question-visual img")&&document.querySelector("[data-lightbox]"),null,{timeout:60000});
   await page.evaluate(()=>document.querySelector("#discussion-question-24 .question-visual img").click());
@@ -39,8 +42,9 @@ try{
   await page.locator("[data-lightbox-close]").click();
   assert.equal(await page.locator("[data-lightbox]").isVisible(),false,"Figure lightbox did not close");
 
-  await page.evaluate(()=>navigator.serviceWorker?.ready);
-  await page.waitForFunction(()=>!!navigator.serviceWorker?.controller,null,{timeout:30000});
+  console.log("Checking service worker installation and offline cache");
+  await page.waitForFunction(async()=>Boolean((await navigator.serviceWorker?.getRegistration())?.active),null,{timeout:20000});
+  await page.waitForFunction(()=>!!navigator.serviceWorker?.controller,null,{timeout:20000});
   await context.setOffline(true);
   await page.reload({waitUntil:"domcontentloaded"});
   await page.waitForFunction(()=>window.__FINAL_SBAS_BANK_READY__===true,null,{timeout:45000});

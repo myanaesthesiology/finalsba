@@ -25,4 +25,4 @@ jobs:
       - name: Mobile browser route and offline tests
         run: |
           python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/finalsba-server.log 2>&1 &
-          node scripts/browser-smoke.mjs
+          timeout 240s node scripts/browser-smoke.mjs
