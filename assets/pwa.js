@@ -1,7 +1,7 @@
 
 (() => {
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
-    window.addEventListener("load", async () => {
+    const registerOffline = async () => {
       try {
         const registration = await navigator.serviceWorker.register("./service-worker.js", {scope:"./", updateViaCache:"none"});
         registration.addEventListener("updatefound", () => {
@@ -11,7 +11,9 @@
           });
         });
       } catch (error) { console.warn("PWA service worker registration failed", error); }
-    });
+    };
+    if (document.readyState === "complete") registerOffline();
+    else window.addEventListener("load", registerOffline, {once:true});
   }
   let installEvent = null;
   const prompt = document.createElement("div"); prompt.className="pwa-install-prompt"; prompt.hidden=true; prompt.innerHTML='<span>Install Final SBAs for app-like launch and offline question-bank access.</span><button type="button">Install</button>'; document.body.appendChild(prompt);
