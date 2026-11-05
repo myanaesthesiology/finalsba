@@ -1,4 +1,4 @@
-const CACHE_NAME="final-sbas-pwa-v13-modular";
+const CACHE_NAME="final-sbas-pwa-v13-1-modular";
 const APP_SHELL=["./index.html","./manifest.webmanifest","./icons/icon-fr-192.png","./icons/icon-fr-512.png",
 "./assets/app.css","./assets/reader.css","./assets/bootstrap.js","./assets/core-app.js","./assets/study-enhancements.js",
 "./assets/mobile-navigation.js","./assets/firebase-config.js","./assets/discussions.js","./assets/reader.js","./assets/pwa.js",

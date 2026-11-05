@@ -3,7 +3,7 @@
 const QUESTIONS=window.__FINAL_SBAS_QUESTIONS__||[];
 const PREF="final-sbas-reader-settings-v13";
 const saved=(()=>{try{return JSON.parse(localStorage.getItem(PREF)||"{}")}catch{return {}}})();
-const settings={theme:saved.theme||"system",size:Number(saved.size)||16,density:saved.density||"comfortable"};
+const settings={theme:saved.theme||"light",size:Number(saved.size)||16,density:saved.density||"comfortable"};
 const container=document.createElement("div");container.id="reader-controls-root";
 container.innerHTML='<div class="reader-toolbar" role="toolbar" aria-label="Reader settings"><button type="button" data-search title="Search questions (Ctrl+K)">⌕ <span>Search</span></button><button type="button" data-small aria-label="Decrease reading text size">A−</button><button type="button" data-large aria-label="Increase reading text size">A+</button><button type="button" data-theme title="Change light or dark theme">◐</button><button type="button" data-density title="Toggle reading density">☷</button><button type="button" data-offline title="Prepare offline figures">⇩</button></div><div class="reader-dialog" data-search-dialog role="dialog" aria-modal="true" aria-labelledby="reader-search-title" hidden><div class="reader-dialog-card"><div class="reader-dialog-top"><h2 id="reader-search-title">Search all 1,187 questions</h2><button type="button" data-close-search aria-label="Close search">×</button></div><label class="reader-search-label" for="reader-query">Clinical term, topic, book, question ID or explanation</label><input id="reader-query" type="search" autocomplete="off" placeholder="e.g. difficult airway, ICU, Q161" aria-controls="reader-results"><p class="reader-search-count" data-search-count>Enter a search term to find questions.</p><ol id="reader-results" class="reader-results"></ol></div></div><div class="reader-lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Zoomable clinical figure" hidden><div class="reader-lightbox-bar"><button type="button" data-zoom-out aria-label="Zoom out">−</button><button type="button" data-zoom-in aria-label="Zoom in">+</button><button type="button" data-zoom-reset>Reset</button><button type="button" data-lightbox-close aria-label="Close figure">×</button></div><div class="reader-lightbox-stage"><img alt="" draggable="false"></div><p class="reader-lightbox-caption"></p></div><div class="reader-toast" role="status" aria-live="polite" hidden></div>';
 document.body.appendChild(container);
@@ -43,7 +43,7 @@ $("[data-search]").onclick=openSearch;$("[data-close-search]").onclick=closeSear
 dlg.addEventListener("click",e=>{if(e.target===dlg)closeSearch();});
 $("[data-small]").onclick=()=>{settings.size=Math.max(14,settings.size-1);apply();toast("Reading text "+settings.size+"px");};
 $("[data-large]").onclick=()=>{settings.size=Math.min(22,settings.size+1);apply();toast("Reading text "+settings.size+"px");};
-$("[data-theme]").onclick=()=>{settings.theme=settings.theme==="system"?"dark":settings.theme==="dark"?"light":"system";apply();toast("Theme: "+settings.theme);};
+$("[data-theme]").onclick=()=>{settings.theme=settings.theme==="light"?"dark":settings.theme==="dark"?"system":"light";apply();toast("Theme: "+settings.theme);};
 $("[data-density]").onclick=()=>{settings.density=settings.density==="comfortable"?"compact":"comfortable";apply();toast("Reading density: "+settings.density);};
 $("[data-offline]").onclick=async()=>{
  if(!("serviceWorker" in navigator)){toast("Offline figures require service-worker support.");return;}
@@ -86,9 +86,23 @@ function showImageError(img){
  const retry=document.createElement("button");retry.type="button";retry.textContent="Retry figure";retry.onclick=()=>{img.style.display="";holder.remove();img.dataset.readerFailed="";img.src=img.src.split("#")[0]+"#retry-"+Date.now();};
  holder.append(span,retry);img.insertAdjacentElement("afterend",holder);
 }
+const readerImageAlt=new Map();
+for(const q of QUESTIONS){
+ const v=q.visual_content||{};
+ if(v.image_url)readerImageAlt.set(v.image_url,v.image_alt||"Clinical source figure for question "+q.id);
+ const urls=q.original_source?.explanation_image_urls||[];
+ urls.forEach((url,i)=>readerImageAlt.set(url,"Explanation figure "+(i+1)+" for question "+q.id));
+}
 function enhanceContent(){
  document.querySelectorAll(".question-visual img,.explanation-image-grid img,.original-source-card img,.discussion-source-answer img").forEach(img=>{
- if(img.dataset.readerEnhanced)return;img.dataset.readerEnhanced="1";img.tabIndex=0;img.setAttribute("role","button");img.setAttribute("aria-label",(img.alt||"Clinical figure")+". Tap to enlarge.");
+ if(img.dataset.readerEnhanced)return;img.dataset.readerEnhanced="1";
+ const preciseAlt=readerImageAlt.get(img.currentSrc||img.src);
+ if(preciseAlt)img.alt=preciseAlt;
+ if(!img.closest("figure")&&!img.parentElement.querySelector(".reader-figure-caption")){
+  const figureCaption=document.createElement("p");figureCaption.className="reader-figure-caption";
+  figureCaption.textContent=img.alt||"Clinical figure";img.insertAdjacentElement("afterend",figureCaption);
+ }
+ img.tabIndex=0;img.setAttribute("role","button");img.setAttribute("aria-label",(img.alt||"Clinical figure")+". Tap to enlarge.");
  img.addEventListener("click",()=>openFigure(img));img.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openFigure(img);}});
  img.addEventListener("error",()=>showImageError(img));if(img.complete&&img.naturalWidth===0&&img.src)showImageError(img);
  });
@@ -98,7 +112,7 @@ function enhanceContent(){
 let queued=false;const observer=new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;enhanceContent();});});
 observer.observe(document.body,{childList:true,subtree:true});enhanceContent();
 let prevY=window.scrollY;window.addEventListener("scroll",()=>{
- const y=window.scrollY,d=y-prevY;if(Math.abs(d)>8&&!dlg.hidden===false){/* no-op */}
+ const y=window.scrollY,d=y-prevY;
  if(Math.abs(d)>8){const hide=y>170&&d>0&&!document.querySelector(".question-nav.is-open");document.documentElement.classList.toggle("reader-scrolling-down",hide);toolbar.classList.toggle("reader-toolbar-hidden",hide);}
  prevY=y;
 },{passive:true});

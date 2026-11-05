@@ -30,3 +30,30 @@ html[data-reader-theme="dark"] .site-header,html[data-reader-theme="dark"] .ques
 html[data-reader-theme="dark"] .sba-clinical-table,html[data-reader-theme="dark"] .sba-clinical-table td,html[data-reader-theme="dark"] .sba-clinical-table th{background:#203334!important;color:#e6f0ed!important}
 html[data-reader-theme="system"]{color-scheme:normal}
 @media(prefers-color-scheme:dark){html[data-reader-theme="system"]{--paper:#0e1718;--surface:#172526;--surface-soft:#203334;--ink:#e6f0ed;--muted:#b9c9c4;--line:#405655;--teal:#55c3b2;--teal-dark:#70d8c7;--teal-soft:#27443f;color-scheme:dark}html[data-reader-theme="system"] body{background:var(--paper);color:var(--ink)}}
+
+.reader-figure-caption{font-size:12px!important;line-height:1.5!important;color:var(--muted,#66736d)!important;margin:8px 0 12px!important;text-align:center}
+html[data-reader-theme="light"]{color-scheme:light}
+@media(prefers-color-scheme:dark){
+ html[data-reader-theme="system"] .site-shell{background:#0e1718!important;color:#e6f0ed!important}
+ html[data-reader-theme="system"] .question-card,
+ html[data-reader-theme="system"] .explanation-panel,
+ html[data-reader-theme="system"] .book-explanation,
+ html[data-reader-theme="system"] .original-source-card,
+ html[data-reader-theme="system"] .page-heading,
+ html[data-reader-theme="system"] .paper-card,
+ html[data-reader-theme="system"] .book-card,
+ html[data-reader-theme="system"] .discussion-readonly-option,
+ html[data-reader-theme="system"] .discussion-embed,
+ html[data-reader-theme="system"] .discussion-source-answer{
+ background:#172526!important;color:#e6f0ed!important;border-color:#405655!important
+ }
+ html[data-reader-theme="system"] .site-header,
+ html[data-reader-theme="system"] .question-nav,
+ html[data-reader-theme="system"] .mobile-bottom-menu,
+ html[data-reader-theme="system"] .option,
+ html[data-reader-theme="system"] .question-actions button{
+ background:#1e3232!important;color:#e6f0ed!important;border-color:#405655!important
+ }
+ html[data-reader-theme="system"] .original-explanation-text,
+ html[data-reader-theme="system"] .option-text{color:#e6f0ed!important}
+}
