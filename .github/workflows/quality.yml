@@ -1,0 +1,20 @@
+name: Final SBA quality checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check all JavaScript syntax
+        run: |
+          for f in assets/*.js service-worker.js; do node --check "$f"; done
+      - name: Question bank and runtime smoke tests
+        run: node scripts/regression.mjs
+      - name: Source fidelity register consistency
+        run: node scripts/source-fidelity.mjs > /tmp/source-audit.log && tail -n 1 /tmp/source-audit.log

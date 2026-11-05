@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 13,
+  "total": 1187,
+  "books": [
+    {
+      "name": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "count": 180,
+      "path": "data/book-1.json"
+    },
+    {
+      "name": "Final FRCA: 300 SBAs",
+      "count": 300,
+      "path": "data/book-2.json"
+    },
+    {
+      "name": "SBAs for the Final FRCA",
+      "count": 263,
+      "path": "data/book-3.json"
+    },
+    {
+      "name": "Get Through Final FRCA",
+      "count": 150,
+      "path": "data/book-4.json"
+    },
+    {
+      "name": "Practice SBA Questions for the Final FRCA",
+      "count": 294,
+      "path": "data/book-5.json"
+    }
+  ],
+  "notes": "Content is fetched after local unlock. Canonical question IDs and answer records are unchanged."
+}

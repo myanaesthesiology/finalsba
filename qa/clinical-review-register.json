@@ -1,0 +1,1467 @@
+{
+  "generatedOn": "2026-11-05",
+  "notice": "Historical review dates are carried through unchanged. New independent clinical review has NOT occurred.",
+  "pending": [
+    {
+      "id": 9,
+      "source": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "source_question": "24",
+      "source_pdf_page": 187,
+      "answer_pdf_pages": [
+        206,
+        207
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 79,
+      "source": "Get Through Final FRCA",
+      "source_question": "2",
+      "source_pdf_page": 79,
+      "answer_pdf_pages": [
+        89,
+        90
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 105,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "G11",
+      "source_pdf_page": 168,
+      "answer_pdf_pages": [
+        180
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 109,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "J12",
+      "source_pdf_page": 215,
+      "answer_pdf_pages": [
+        225,
+        226
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 161,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "B24",
+      "source_pdf_page": 55,
+      "answer_pdf_pages": [
+        69
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "malformed_and_current_pathway_check_required",
+      "checks": [
+        "duplicate_option_text",
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 187,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "18",
+      "source_pdf_page": 50,
+      "answer_pdf_pages": [
+        58
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 194,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "12",
+      "source_pdf_page": 157,
+      "answer_pdf_pages": [
+        163
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 211,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "K19",
+      "source_pdf_page": 241,
+      "answer_pdf_pages": [
+        252
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 258,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "13",
+      "source_pdf_page": 77,
+      "answer_pdf_pages": [
+        84
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 285,
+      "source": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "source_question": "9",
+      "source_pdf_page": 81,
+      "answer_pdf_pages": [
+        95
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 290,
+      "source": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "source_question": "28",
+      "source_pdf_page": 152,
+      "answer_pdf_pages": [
+        175
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 291,
+      "source": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "source_question": "18",
+      "source_pdf_page": 185,
+      "answer_pdf_pages": [
+        203
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 292,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "5",
+      "source_pdf_page": 13,
+      "answer_pdf_pages": [
+        27
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 293,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "6",
+      "source_pdf_page": 14,
+      "answer_pdf_pages": [
+        27,
+        28,
+        29
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 297,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "28",
+      "source_pdf_page": 267,
+      "answer_pdf_pages": [
+        294,
+        295
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 301,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "6",
+      "source_pdf_page": 339,
+      "answer_pdf_pages": [
+        352,
+        353,
+        354
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 302,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "8",
+      "source_pdf_page": 17,
+      "answer_pdf_pages": [
+        25
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 305,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "3",
+      "source_pdf_page": 30,
+      "answer_pdf_pages": [
+        38
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 308,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "1",
+      "source_pdf_page": 60,
+      "answer_pdf_pages": [
+        67,
+        68
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 309,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "15",
+      "source_pdf_page": 91,
+      "answer_pdf_pages": [
+        99,
+        100
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 310,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "6",
+      "source_pdf_page": 105,
+      "answer_pdf_pages": [
+        110
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 315,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "15",
+      "source_pdf_page": 77,
+      "answer_pdf_pages": [
+        84,
+        85
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 317,
+      "source": "Get Through Final FRCA",
+      "source_question": "15",
+      "source_pdf_page": 17,
+      "answer_pdf_pages": [
+        32,
+        33
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 325,
+      "source": "Get Through Final FRCA",
+      "source_question": "11",
+      "source_pdf_page": 146,
+      "answer_pdf_pages": [
+        159,
+        160
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 327,
+      "source": "Get Through Final FRCA",
+      "source_question": "26",
+      "source_pdf_page": 150,
+      "answer_pdf_pages": [
+        170,
+        171
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 331,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "B25",
+      "source_pdf_page": 55,
+      "answer_pdf_pages": [
+        69,
+        70
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 334,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "D3",
+      "source_pdf_page": 98,
+      "answer_pdf_pages": [
+        108
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 336,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "A24",
+      "source_pdf_page": 31,
+      "answer_pdf_pages": [
+        46
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 338,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "G1",
+      "source_pdf_page": 166,
+      "answer_pdf_pages": [
+        175
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 341,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "J2",
+      "source_pdf_page": 212,
+      "answer_pdf_pages": [
+        221,
+        222
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 343,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "K1",
+      "source_pdf_page": 236,
+      "answer_pdf_pages": [
+        244
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 345,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "K26",
+      "source_pdf_page": 242,
+      "answer_pdf_pages": [
+        255,
+        256
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 355,
+      "source": "Single Best Answer MCQs in Anaesthesia, Vol. I",
+      "source_question": "17",
+      "source_pdf_page": 20,
+      "answer_pdf_pages": [
+        37,
+        38
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "figure_or_table_mention_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 394,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "A20",
+      "source_pdf_page": 30,
+      "answer_pdf_pages": [
+        43,
+        44
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 398,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "F17",
+      "source_pdf_page": 146,
+      "answer_pdf_pages": [
+        159
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 497,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "20",
+      "source_pdf_page": 132,
+      "answer_pdf_pages": [
+        138,
+        139
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "malformed_no_unique_answer",
+      "checks": [
+        "duplicate_option_text",
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 592,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "7",
+      "source_pdf_page": 179,
+      "answer_pdf_pages": [
+        187
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 652,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "F30",
+      "source_pdf_page": 150,
+      "answer_pdf_pages": [
+        165
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 662,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "21",
+      "source_pdf_page": 19,
+      "answer_pdf_pages": [
+        43,
+        44
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "source_text_repaired_answer_retained",
+      "checks": [
+        "duplicate_option_text",
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 683,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "21",
+      "source_pdf_page": 138,
+      "answer_pdf_pages": [
+        161
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 714,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "9",
+      "source_pdf_page": 216,
+      "answer_pdf_pages": [
+        234,
+        235
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 753,
+      "source": "Get Through Final FRCA",
+      "source_question": "9",
+      "source_pdf_page": 49,
+      "answer_pdf_pages": [
+        61,
+        62
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 763,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "B8",
+      "source_pdf_page": 51,
+      "answer_pdf_pages": [
+        61
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "figure_or_table_mention_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 782,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "16",
+      "source_pdf_page": 17,
+      "answer_pdf_pages": [
+        39,
+        40
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "figure_or_table_mention_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 788,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "F7",
+      "source_pdf_page": 144,
+      "answer_pdf_pages": [
+        154
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 791,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "G5",
+      "source_pdf_page": 167,
+      "answer_pdf_pages": [
+        177
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 839,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "B21",
+      "source_pdf_page": 54,
+      "answer_pdf_pages": [
+        67,
+        68
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 845,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "E24",
+      "source_pdf_page": 126,
+      "answer_pdf_pages": [
+        138,
+        139
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 863,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "7",
+      "source_pdf_page": 75,
+      "answer_pdf_pages": [
+        82
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 929,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "F16",
+      "source_pdf_page": 146,
+      "answer_pdf_pages": [
+        158,
+        159
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "corrected_but_question_remains_ambiguous",
+      "checks": [
+        "duplicate_option_text",
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 930,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "H9",
+      "source_pdf_page": 191,
+      "answer_pdf_pages": [
+        201,
+        202
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "missing_key_recovered_from_pdf",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 956,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "8",
+      "source_pdf_page": 54,
+      "answer_pdf_pages": [
+        70
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 958,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "12",
+      "source_pdf_page": 135,
+      "answer_pdf_pages": [
+        153,
+        154
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 959,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "1",
+      "source_pdf_page": 298,
+      "answer_pdf_pages": [
+        308
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 960,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "8",
+      "source_pdf_page": 216,
+      "answer_pdf_pages": [
+        233,
+        234
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 962,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "14",
+      "source_pdf_page": 302,
+      "answer_pdf_pages": [
+        320,
+        321
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 963,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "13",
+      "source_pdf_page": 55,
+      "answer_pdf_pages": [
+        75,
+        76
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 987,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "12",
+      "source_pdf_page": 341,
+      "answer_pdf_pages": [
+        359,
+        360
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "list_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 993,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "29",
+      "source_pdf_page": 184,
+      "answer_pdf_pages": [
+        193
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 994,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "18",
+      "source_pdf_page": 158,
+      "answer_pdf_pages": [
+        164
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 995,
+      "source": "SBAs for the Final FRCA",
+      "source_question": "20",
+      "source_pdf_page": 182,
+      "answer_pdf_pages": [
+        190,
+        191
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1013,
+      "source": "Get Through Final FRCA",
+      "source_question": "17",
+      "source_pdf_page": 17,
+      "answer_pdf_pages": [
+        34
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1020,
+      "source": "Get Through Final FRCA",
+      "source_question": "19",
+      "source_pdf_page": 114,
+      "answer_pdf_pages": [
+        131
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1024,
+      "source": "Get Through Final FRCA",
+      "source_question": "8",
+      "source_pdf_page": 145,
+      "answer_pdf_pages": [
+        157,
+        158
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required",
+        "reference_layout_manual_check"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1028,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "A7",
+      "source_pdf_page": 26,
+      "answer_pdf_pages": [
+        37
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1043,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "E22",
+      "source_pdf_page": 125,
+      "answer_pdf_pages": [
+        137,
+        138
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1048,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "G13",
+      "source_pdf_page": 169,
+      "answer_pdf_pages": [
+        181,
+        182
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1049,
+      "source": "Practice SBA Questions for the Final FRCA",
+      "source_question": "H12",
+      "source_pdf_page": 192,
+      "answer_pdf_pages": [
+        203,
+        204
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1101,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "23",
+      "source_pdf_page": 139,
+      "answer_pdf_pages": [
+        162
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "source_text_repaired_answer_retained",
+      "checks": [
+        "option_count_not_five",
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "id": 1102,
+      "source": "Final FRCA: 300 SBAs",
+      "source_question": "21",
+      "source_pdf_page": 138,
+      "answer_pdf_pages": [
+        161
+      ],
+      "recorded_review_on": "2026-08-08",
+      "recorded_review_status": "potentially_outdated_or_context_sensitive_answer_provisionally_retained",
+      "checks": [
+        "clinical_review_required"
+      ],
+      "pdf_visual_comparison": "not_possible_without_original_pdf",
+      "emphasis_formatting": "unverified_plain_text_extraction",
+      "new_review_date": null,
+      "new_review_status": "pending",
+      "reviewer": null,
+      "notes": null
+    }
+  ]
+}

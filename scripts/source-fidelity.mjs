@@ -1,0 +1,11 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+const audit=JSON.parse(fs.readFileSync("qa/source-fidelity-report.json","utf8"));
+const register=JSON.parse(fs.readFileSync("qa/clinical-review-register.json","utf8"));
+assert.equal(audit.questions.length,1187);
+assert.equal(new Set(audit.questions.map(x=>x.id)).size,1187);
+assert.ok(audit.questions.every(x=>x.pdf_visual_comparison==="not_possible_without_original_pdf"),"Do not mislabel unverified originals");
+assert.ok(register.pending.length>0,"Existing clinical flags were unexpectedly cleared");
+assert.ok(register.pending.every(x=>x.new_review_date===null&&x.new_review_status==="pending"),"Unverified clinical entry marked reviewed");
+for(const q of audit.questions)if(q.checks.length)console.log("CHECK Q"+q.id+": "+q.checks.join(", "));
+console.log("AUDIT PASS: "+audit.questions.length+" screened; "+register.pending.length+" in specialist/source review queue. Source PDF typography not independently checked.");
