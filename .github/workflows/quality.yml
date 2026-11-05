@@ -18,3 +18,11 @@ jobs:
         run: node scripts/regression.mjs
       - name: Source fidelity register consistency
         run: node scripts/source-fidelity.mjs > /tmp/source-audit.log && tail -n 1 /tmp/source-audit.log
+      - name: Install browser test dependency
+        run: |
+          npm install --no-save playwright@latest
+          npx playwright install --with-deps chromium
+      - name: Mobile browser route and offline tests
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/finalsba-server.log 2>&1 &
+          node scripts/browser-smoke.mjs
