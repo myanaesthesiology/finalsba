@@ -1,9 +1,9 @@
 (()=>{
 "use strict";
 const files=["data/book-1.json","data/book-2.json","data/book-3.json","data/book-4.json","data/book-5.json"];
-const scripts=[["core-app.js",false],["study-enhancements.js",false],["mobile-navigation.js",false],["firebase-config.js",false],["discussions.js",true],["reader.js",false],["pwa.js",false]];
+const scripts=[["source-typography.js",false],["core-app.js",false],["study-enhancements.js",false],["mobile-navigation.js",false],["firebase-config.js",false],["discussions.js",true],["reader.js",false],["pwa.js",false]];
 let busy=false;
-function add(path,module){return new Promise((resolve,reject)=>{const node=document.createElement("script");node.src="./assets/"+path+"?v=13.2";if(module)node.type="module";node.onload=resolve;node.onerror=()=>reject(Error("Cannot load "+path));document.body.appendChild(node);});}
+function add(path,module){return new Promise((resolve,reject)=>{const node=document.createElement("script");node.src="./assets/"+path+"?v=13.3";if(module)node.type="module";node.onload=resolve;node.onerror=()=>reject(Error("Cannot load "+path));document.body.appendChild(node);});}
 async function start(){
  if(busy||document.body.classList.contains("access-locked"))return;busy=true;
  try{

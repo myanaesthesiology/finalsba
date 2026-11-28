@@ -1,6 +1,6 @@
-const CACHE_NAME="final-sbas-pwa-v13-2-modular";
+const CACHE_NAME="final-sbas-pwa-v13-3-typography";
 const APP_SHELL=["./index.html","./manifest.webmanifest","./icons/icon-fr-192.png","./icons/icon-fr-512.png",
-"./assets/app.css","./assets/reader.css","./assets/bootstrap.js","./assets/core-app.js","./assets/study-enhancements.js",
+"./assets/app.css","./assets/reader.css","./assets/contrast.css","./assets/bootstrap.js","./assets/source-typography.js","./assets/core-app.js","./assets/study-enhancements.js",
 "./assets/mobile-navigation.js","./assets/firebase-config.js","./assets/discussions.js","./assets/reader.js","./assets/pwa.js",
 "./data/bank-index.json","./data/book-1.json","./data/book-2.json","./data/book-3.json","./data/book-4.json","./data/book-5.json","./data/figures.json"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting())));

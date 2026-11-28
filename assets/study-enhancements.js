@@ -2406,14 +2406,14 @@
 
   function explanationHtml(question) {
     const source = question.original_source || {};
-    const paragraphs = cleanParagraphs(source.original_answer_explanation);
+    const formattedExplanation = window.FinalSbaSourceTypography.render(source.original_answer_explanation);
     const imageUrls = source.explanation_image_urls || [];
     return `
       <section class="book-explanation" data-book-explanation-for="${question.id}" aria-label="Original book explanation for question ${question.id}">
         <p class="eyebrow">Original book answer</p>
         <h3>Explanation reproduced from the source</h3>
         <p class="source-line">${escapeHtml(source.book_title)} · ${escapeHtml(source.source_group)} · Question ${escapeHtml(source.source_question_number)} · ${escapeHtml(sourcePageLabel(source))}</p>
-        <div class="original-explanation-text">${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</div>
+        <div class="original-explanation-text">${formattedExplanation}</div>
         ${imageUrls.length ? `<div class="explanation-image-grid">${imageUrls.map((url, index) => `<img src="${escapeHtml(url)}" alt="${imageUrls.length > 1 ? `Explanation figure ${index + 1}` : "Explanation figure"}" loading="lazy" decoding="async">`).join("")}</div>` : ""}
         <p class="ai-caveat">${escapeHtml(question.ai_caveat || "This transcription and interface were prepared with AI assistance and require independent checking against the original source and current clinical guidance.")}</p>
       </section>

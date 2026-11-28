@@ -1,0 +1,60 @@
+/* FinalSBA v13.3: non-destructive source typography */
+.original-explanation-text p,.discussion-explanation-prose p {white-space:normal!important;margin:0 0 1em;overflow-wrap:break-word}
+.original-explanation-text p:last-child,.discussion-explanation-prose p:last-child{margin-bottom:0}
+.original-explanation-text .source-format-heading,.discussion-explanation-prose .source-format-heading{margin:1.2em 0 .5em;font-size:calc(var(--reader-font-size,16px)*.95);font-weight:800;line-height:1.45}
+.original-explanation-text ul.source-format-list,.discussion-explanation-prose ul.source-format-list{list-style:disc outside}
+.original-explanation-text ol.source-format-list,.discussion-explanation-prose ol.source-format-list{list-style:decimal outside}
+.original-explanation-text .source-format-list,.discussion-explanation-prose .source-format-list{padding-inline-start:1.55em;margin:.4em 0 1em}
+.original-explanation-text .source-format-list li,.discussion-explanation-prose .source-format-list li{display:list-item;padding-inline-start:.12em;margin:.35em 0;font-size:var(--reader-font-size,16px);line-height:1.65}
+.original-explanation-text .source-format-reference,.discussion-explanation-prose .source-format-reference{margin:.35em 0 .7em;line-height:1.55;overflow-wrap:anywhere}
+.original-explanation-text .source-format-answer,.discussion-explanation-prose .source-format-answer{font-weight:750}
+.original-explanation-text,.discussion-explanation-prose{line-height:1.7;max-width:80ch}
+/* High-contrast variant applies to explicit dark and system dark reader preferences */
+html.reader-contrast-dark{--paper:#0c181a;--surface:#192c2d;--surface-soft:#263c3d;--ink:#f1faf6;--muted:#c5d7d0;--line:#58736c;--teal:#80e6d1;--teal-dark:#94f2df;--teal-soft:#274a44;color-scheme:dark}
+html.reader-contrast-dark .mode-card,
+html.reader-contrast-dark .card,
+html.reader-contrast-dark #study-topic-app .book-setup,
+html.reader-contrast-dark #study-topic-app .paper-card,
+html.reader-contrast-dark #study-topic-app .book-card,
+html.reader-contrast-dark .builder-panel,
+html.reader-contrast-dark .book-explanation,
+html.reader-contrast-dark .result-summary,
+html.reader-contrast-dark .review-queue-row,
+html.reader-contrast-dark .original-source-card,
+html.reader-contrast-dark .discussion-source-answer{
+ background:#192c2d!important;color:#f1faf6!important;border-color:#58736c!important
+}
+html.reader-contrast-dark .mode-card :is(h2,h3,p,strong,small,b,em),
+html.reader-contrast-dark .book-explanation p,
+html.reader-contrast-dark .discussion-explanation-prose,
+html.reader-contrast-dark .original-explanation-text,
+html.reader-contrast-dark .discussion-source-answer p,
+html.reader-contrast-dark :is(.book-card,.paper-card) strong{color:#f1faf6!important}
+html.reader-contrast-dark :is(.mode-card small,.source-line,.question-source,.ai-caveat,.original-source-meta,.reader-figure-caption){color:#c5d7d0!important}
+html.reader-contrast-dark .primary-button,
+html.reader-contrast-dark .question-actions .primary-button,
+html.reader-contrast-dark .autosave-resume-actions .primary-button,
+html.reader-contrast-dark #study-topic-app .primary-button{background:#086d63!important;border:1px solid #69dfcb!important;color:#fff!important;opacity:1}
+html.reader-contrast-dark .secondary-button,
+html.reader-contrast-dark .question-actions .secondary-button,
+html.reader-contrast-dark .autosave-resume-actions .secondary-button{background:#25423f!important;border:1px solid #93b7ad!important;color:#fff!important;opacity:1}
+html.reader-contrast-dark button:disabled{opacity:.57!important;cursor:not-allowed}
+html.reader-contrast-dark button:focus-visible,html.reader-contrast-dark a:focus-visible{outline:3px solid #b4ffe6!important;outline-offset:3px}
+html.reader-contrast-dark :is(.autosave-resume-card,.study-resume-options,.autosave-restored-note,.continue-card,.autosave-indicator){
+ background:#1b3838!important;border:1px solid #7ca9a0!important;color:#f1faf6!important
+}
+html.reader-contrast-dark :is(.autosave-resume-copy small,.study-resume-options small,.autosave-indicator span){color:#a6f1df!important}
+html.reader-contrast-dark :is(.autosave-resume-copy strong,.autosave-resume-copy span,.study-resume-options strong,.study-resume-options span,.autosave-restored-note,.continue-card strong,.continue-card small,.continue-card em){color:#f1faf6!important}
+html.reader-contrast-dark .mobile-bottom-menu{background:#1b3130!important;color:#f1faf6!important;border-color:#718f87!important}
+html.reader-contrast-dark .mobile-bottom-menu button{background:transparent!important;color:#e3f0eb!important;border-right:1px solid #597c72!important;opacity:1!important}
+html.reader-contrast-dark .mobile-bottom-menu button:is(.active,[aria-current="page"]){background:#386357!important;color:#fff!important}
+html.reader-contrast-dark .mobile-bottom-menu .mobile-menu-icon{color:inherit!important;opacity:1!important}
+html.reader-contrast-dark :is(.question-nav,.site-header,.reader-toolbar){background:#1b3130!important;color:#f1faf6!important;border-color:#718f87!important}
+html.reader-contrast-dark .reader-toolbar button{color:#f1faf6!important}
+html.reader-contrast-dark :is(.question-card .option,.discussion-readonly-option,.mode-choice,.book-option){background:#223a39!important;color:#f1faf6!important;border-color:#6e8d85!important}
+html.reader-contrast-dark :is(.question-card .option.selected,.book-option.selected){background:#2a6055!important;border-color:#86e5d0!important}
+html.reader-contrast-dark :is(.reader-swipe-hint,.source-format-heading){color:#a6f1df!important}
+html.reader-contrast-dark input:not([type=checkbox]):not([type=radio]),
+html.reader-contrast-dark select,
+html.reader-contrast-dark textarea{background:#162b2b!important;color:#f1faf6!important;border-color:#83aca0!important}
+html.reader-contrast-dark input::placeholder,html.reader-contrast-dark textarea::placeholder{color:#b9cec5!important}

@@ -219,17 +219,8 @@ function renderDiscussionsPage(){
   hideOtherAppsForDiscussion(); const root=discussionRoot(); root.innerHTML=`${discussionHeader()}<main class="page-width inner-page discussion-page"><div class="page-heading"><p class="eyebrow">Community learning</p><h1>Discussions</h1><p>Browse questions with user discussion. Comments are shared across Study, Test, Timed, Mock and Original Book modes for the same canonical question.</p></div><div class="discussion-page-toolbar"><div class="discussion-tabs" data-scope-tabs><button class="active" data-discussion-scope="all">All discussions</button><button data-discussion-scope="mine">My discussions</button></div><div class="discussion-tabs" data-group-tabs><button class="active" data-discussion-group="recent">Recent</button><button data-discussion-group="topic">By topic</button><button data-discussion-group="book">By book</button></div></div><div data-discussion-index-body></div></main>${discussionFooter()}`; bindDiscussionPageNav(root); loadDiscussionIndex();
 }
 
-function sourceTextHtml(text){
-  let references=false;
-  return String(text||"").trim().split(/\n\s*\n/).filter(Boolean).map(block=>{
-    const lines=block.split(/\n/).map(s=>s.trim()).filter(Boolean);
-    if(!lines.length)return "";
-    if(/^REFERENCES?\s*:?\s*$/i.test(lines[0])){references=true;return "<h3>References</h3>";}
-    if(references)return '<p class="discussion-reference">'+escapeHtml(lines.join(" "))+"</p>";
-    if(lines.every(s=>/^(?:[•\-–]|\d+[.)])\s+/.test(s)))return "<ul>"+lines.map(s=>"<li>"+escapeHtml(s.replace(/^(?:[•\-–]|\d+[.)])\s+/,""))+"</li>").join("")+"</ul>";
-    return "<p>"+lines.map(escapeHtml).join("<br>")+"</p>";
-  }).join("");
-}
+function sourceTextHtml(text){return window.FinalSbaSourceTypography.render(text);}
+
 function sourceAnswerHtml(q){
   const s=q.original_source||{},r=q.answer_review||{},v=q.visual_content||{},key=String(q.reviewed_answer||q.answer||s.answer_letter_in_source||"Not recorded");
   const answer=(q.options||[]).find(opt=>String(opt).toUpperCase().startsWith(key.toUpperCase()+"."));

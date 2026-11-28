@@ -21,7 +21,7 @@ const html=read("index.html");
 assert.ok(!html.includes('id="question-data"'),"Question payload must not be in HTML shell");
 assert.ok(!html.includes("Work through 1187 single best answer"),"Homepage redundant copy restored");
 assert.ok(html.includes("assets/bootstrap.js"),"Missing loader");
-for(const file of ["assets/core-app.js","assets/study-enhancements.js","assets/discussions.js","assets/reader.js","assets/pwa.js","assets/app.css","assets/reader.css","service-worker.js"])assert.ok(read(file).length>100,"Missing asset "+file);
+for(const file of ["assets/source-typography.js","assets/contrast.css","assets/core-app.js","assets/study-enhancements.js","assets/discussions.js","assets/reader.js","assets/pwa.js","assets/app.css","assets/reader.css","service-worker.js"])assert.ok(read(file).length>100,"Missing asset "+file);
 assert.ok(read("assets/discussions.js").includes("sourceAnswerHtml(q)"),"Discussion answer missing");
 assert.ok(read("assets/reader.js").includes("original_answer_explanation"),"Full-text explanation index missing");
 assert.ok(read("service-worker.js").includes("CACHE_FIGURES"),"Offline image cache missing");

@@ -14,6 +14,8 @@ jobs:
       - name: Check all JavaScript syntax
         run: |
           for f in assets/*.js service-worker.js; do node --check "$f"; done
+      - name: Check typography and contrast regression
+        run: node scripts/typography.mjs
       - name: Question bank and runtime smoke tests
         run: node scripts/regression.mjs
       - name: Source fidelity register consistency
