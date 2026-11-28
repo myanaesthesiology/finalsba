@@ -18,11 +18,20 @@ function render(input){
  for(const block of blocks){
   const lines=block.split("\n").map(x=>x.trim()).filter(Boolean);
   if(!lines.length)continue;
-  if(lines.length===1&&heading.test(lines[0])){
+  if(heading.test(lines[0])){
    references=/reading|reference|bibliography/i.test(lines[0]);
-   output.push('<h4 class="source-format-heading">'+escape(lines[0])+"</h4>");continue;
+   output.push('<h4 class="source-format-heading">'+escape(lines.shift())+"</h4>");
+   if(!lines.length)continue;
   }
-  if(references){para(lines,"source-format-reference");continue;}
+  if(references){
+   let citation=[];
+   for(const line of lines){
+    if(/^\d{1,3}[.)]\s+/.test(line)&&citation.length){para(citation,"source-format-reference");citation=[];}
+    citation.push(line);
+   }
+   if(citation.length)para(citation,"source-format-reference");
+   continue;
+  }
   if(lines.length===1&&answer.test(lines[0])){para(lines,"source-format-answer");continue;}
   let text=[],list=[],type="",start=1;
   const flushText=()=>{if(text.length)para(text);text=[];};
